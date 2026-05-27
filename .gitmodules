@@ -1,0 +1,3 @@
+[submodule "qa/LLM-Interview-Questions-and-Answers-Hub"]
+	path = qa/LLM-Interview-Questions-and-Answers-Hub
+	url = https://github.com/KalyanKS-NLP/LLM-Interview-Questions-and-Answers-Hub.git
